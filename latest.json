@@ -1,12 +1,12 @@
 {
- "version": "2.54.0",
- "url": "SekexBot_Android_v2.54.0.zip",
- "sha256": "437f3bee9eb0b4fee424f97dbceae92f1e7ce7207eed4144bcd5aeef37398d45",
- "notes": "Winners only",
+ "version": "2.58.1",
+ "url": "SekexBot_Android_v2.58.1.zip",
+ "sha256": "165c634c3decbb8ea6eb383f8886bf7e157f1907bf6719b52f8f53a111e0ccae",
+ "notes": "A '\ud83c\udfaf TP / SL' button on each of your own positions (Positions tab)",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.54.0",
-  "url": "admin_v2.54.0.enc",
-  "sha256": "d26a677a5e7cb29c819968474790c982505e584a710c14a51cbd5afcddf20966"
+  "version": "2.58.1",
+  "url": "admin_v2.58.1.enc",
+  "sha256": "219f7006c90a584c92bae1db19f0d6bac03b41b337d7b09510da08797981359d"
  }
 }
