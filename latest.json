@@ -1,12 +1,12 @@
 {
- "version": "2.59.0",
- "url": "SekexBot_Android_v2.59.0.zip",
- "sha256": "de6873012ecc46dd12e4715f989e7d6774eef720c7f8a4e8cf27e411c0da1e9a",
- "notes": "Trade pad",
+ "version": "2.62.0",
+ "url": "SekexBot_Android_v2.62.0.zip",
+ "sha256": "99c4ffbfed2bde414e1a845e46037af535e9f389206ddc93a002647aacfd660c",
+ "notes": "Night mode",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.59.0",
-  "url": "admin_v2.59.0.enc",
-  "sha256": "00b1408f517639d97a1acbc3d7101fc8d8caae612a1a9fda1a1358311faefe6e"
+  "version": "2.62.0",
+  "url": "admin_v2.62.0.enc",
+  "sha256": "d4ee2b3ded3fd271e95fafd58f260d2c5364e3cc44469c7daf7dd489fbbb4446"
  }
 }
