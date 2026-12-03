@@ -1,12 +1,12 @@
 {
- "version": "2.64.0",
- "url": "SekexBot_Android_v2.64.0.zip",
- "sha256": "d4e31f0465af5508bb551a841a82a51fc340cb49ad414b9fd660408bcfc29dad",
- "notes": "Trade pad on the Positions tab (first card, positions right under it) with a new one-tap FLIP key (long becomes short, short becomes long, same size; key F)",
+ "version": "2.66.0",
+ "url": "SekexBot_Android_v2.66.0.zip",
+ "sha256": "a0412fd882f8608a8e764f88978fa935f2deba8179666e755a982f4ffd546e26",
+ "notes": "Trade pad (Positions and Manual)",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.64.0",
-  "url": "admin_v2.64.0.enc",
-  "sha256": "b085ae48dd69e17ff149a85da5c17a3ebee9ac8147ed6794ddcecd822c694b69"
+  "version": "2.66.0",
+  "url": "admin_v2.66.0.enc",
+  "sha256": "d7ee91cda34e3765fd06bdcafaff5668b8e92b9b089f204281d34199f8f70e20"
  }
 }
