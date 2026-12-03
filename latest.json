@@ -1,12 +1,12 @@
 {
- "version": "2.66.0",
- "url": "SekexBot_Android_v2.66.0.zip",
- "sha256": "a0412fd882f8608a8e764f88978fa935f2deba8179666e755a982f4ffd546e26",
- "notes": "Trade pad (Positions and Manual)",
+ "version": "2.70.1",
+ "url": "SekexBot_Android_v2.70.1.zip",
+ "sha256": "788c70b1c8432fed1acfd07b3b4ea773fc0ae7ea8849b7c2515b228cdea48241",
+ "notes": "When Alpaca refuses an order the pad now says why with the numbers",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.66.0",
-  "url": "admin_v2.66.0.enc",
-  "sha256": "d7ee91cda34e3765fd06bdcafaff5668b8e92b9b089f204281d34199f8f70e20"
+  "version": "2.70.1",
+  "url": "admin_v2.70.1.enc",
+  "sha256": "2c7ee31d425e073bceec247ac39be9174fc12eb760cd8c74dcb2d7c59c519e26"
  }
 }
