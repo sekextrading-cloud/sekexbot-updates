@@ -1,12 +1,12 @@
 {
- "version": "2.72.0",
- "url": "SekexBot_Android_v2.72.0.zip",
- "sha256": "e47a383434aa1a8b1ee1b824de246c380ce34b2f05916768f0442a9a77e84f6f",
- "notes": "Trade pad",
+ "version": "2.81.0",
+ "url": "SekexBot_Android_v2.81.0.zip",
+ "sha256": "305d59a1112cbbb2f67e5018938ea4d65003efbbaf153abf3bf55579692ecd89",
+ "notes": "Pad buttons are back the way they were",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.72.0",
-  "url": "admin_v2.72.0.enc",
-  "sha256": "27ff316366abd988db0dc0d85122b1ef2694f05746a881c4b5ffd87387b661c5"
+  "version": "2.81.0",
+  "url": "admin_v2.81.0.enc",
+  "sha256": "c34114f2856aba0f59b6e42ef0e6695f81d42193a792e4638bb521a06ca75225"
  }
 }
