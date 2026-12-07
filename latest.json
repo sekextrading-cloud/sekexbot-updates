@@ -1,12 +1,12 @@
 {
- "version": "2.81.0",
- "url": "SekexBot_Android_v2.81.0.zip",
- "sha256": "305d59a1112cbbb2f67e5018938ea4d65003efbbaf153abf3bf55579692ecd89",
- "notes": "Pad buttons are back the way they were",
+ "version": "2.81.1",
+ "url": "SekexBot_Android_v2.81.1.zip",
+ "sha256": "8fc9a4f2a0be6f62bdfa26164ff8237759ff815b35d76cc0ca279cf6337d47e1",
+ "notes": "Scalp keys",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.81.0",
-  "url": "admin_v2.81.0.enc",
-  "sha256": "c34114f2856aba0f59b6e42ef0e6695f81d42193a792e4638bb521a06ca75225"
+  "version": "2.81.1",
+  "url": "admin_v2.81.1.enc",
+  "sha256": "0450b0d5f1a176bd8711b21ceea23033f65dfe39682b8d0bc9a04008cd4e3b68"
  }
 }
