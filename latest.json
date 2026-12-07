@@ -1,12 +1,11 @@
 {
- "version": "2.81.1",
- "url": "SekexBot_Android_v2.81.1.zip",
- "sha256": "8fc9a4f2a0be6f62bdfa26164ff8237759ff815b35d76cc0ca279cf6337d47e1",
- "notes": "Scalp keys",
- "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
+ "version": "2.82.0",
+ "url": "SekexBot_Android_v2.82.0.zip",
+ "sha256": "cc9415a8f3a19d488a2850b962f08c65d2c233f3cc8ae9f82c2b47635e7d536a",
+ "notes": "Auto-harvest BOTH WAYS (Positions tab, under Quick Harvest)",
  "admin": {
-  "version": "2.81.1",
-  "url": "admin_v2.81.1.enc",
-  "sha256": "0450b0d5f1a176bd8711b21ceea23033f65dfe39682b8d0bc9a04008cd4e3b68"
+  "version": "2.82.0",
+  "url": "admin_v2.82.0.enc",
+  "sha256": "6eb2c85b6c54f634b24bb43f952e7179156d453824344af087d2b482ba21883e"
  }
 }
