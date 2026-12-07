@@ -1,0 +1,6 @@
+{
+ "version": "2.1.2",
+ "url": "SekexBot_Windows_Layer_v2.1.2.zip",
+ "sha256": "4d94ec991d42c7e4f52bd701b4c9e5185995ba9eb2d49f3c8cacd4b96707b1d1",
+ "notes": "Updates no longer fail on an unreadable app-window profile file"
+}
