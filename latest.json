@@ -1,12 +1,12 @@
 {
- "version": "2.82.2",
- "url": "SekexBot_Android_v2.82.2.zip",
- "sha256": "cbb3c1e88e32c85dfa71a0dd73d4deae72d7463f79e39d116eac14b764998b3e",
- "notes": "Guard Auto-flip is REMOVED",
+ "version": "2.83.0",
+ "url": "SekexBot_Android_v2.83.0.zip",
+ "sha256": "cb7250f6262535d47eda29c60997c65fb2c3c94fbdedc9e9d9b2e0795dc2ad70",
+ "notes": "Harvest both ways can now run on LIVE",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.82.2",
-  "url": "admin_v2.82.2.enc",
-  "sha256": "78fc0c91a274dc1099f2342bff4406d7af858a92cbb9b2f34e7cfa0b9030394e"
+  "version": "2.83.0",
+  "url": "admin_v2.83.0.enc",
+  "sha256": "90d9215a4fe2426cca01e801738ecf3c48e3475dfaa774a7922a9983fb80501a"
  }
 }
