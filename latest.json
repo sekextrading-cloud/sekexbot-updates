@@ -1,12 +1,12 @@
 {
- "version": "2.83.0",
- "url": "SekexBot_Android_v2.83.0.zip",
- "sha256": "cb7250f6262535d47eda29c60997c65fb2c3c94fbdedc9e9d9b2e0795dc2ad70",
- "notes": "Harvest both ways can now run on LIVE",
+ "version": "2.84.0",
+ "url": "SekexBot_Android_v2.84.0.zip",
+ "sha256": "b56242584e1484dbeb1de8d38f2b3b6690deff7fffac99079bc7685b4e8936b0",
+ "notes": "Positions tab",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.83.0",
-  "url": "admin_v2.83.0.enc",
-  "sha256": "90d9215a4fe2426cca01e801738ecf3c48e3475dfaa774a7922a9983fb80501a"
+  "version": "2.84.0",
+  "url": "admin_v2.84.0.enc",
+  "sha256": "20e84d5d103d75485ebb2f25913aa201ada9c8d962390e6715fa5ce444deb26c"
  }
 }
