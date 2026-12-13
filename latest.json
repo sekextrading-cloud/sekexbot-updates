@@ -1,12 +1,12 @@
 {
- "version": "2.84.0",
- "url": "SekexBot_Android_v2.84.0.zip",
- "sha256": "b56242584e1484dbeb1de8d38f2b3b6690deff7fffac99079bc7685b4e8936b0",
- "notes": "Positions tab",
+ "version": "2.85.0",
+ "url": "SekexBot_Android_v2.85.0.zip",
+ "sha256": "a4c6158ecb1a53247a252be87fd1e9e98060c4235143435abcf0b2e9a2b58395",
+ "notes": "Pullback Buyer, New card on the Auto tab, Safety",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.84.0",
-  "url": "admin_v2.84.0.enc",
-  "sha256": "20e84d5d103d75485ebb2f25913aa201ada9c8d962390e6715fa5ce444deb26c"
+  "version": "2.85.0",
+  "url": "admin_v2.85.0.enc",
+  "sha256": "2b5559c99ff43d701c9ead2d502f2e73651ce9fad7441cec5a3c35e7235183cf"
  }
 }
