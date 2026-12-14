@@ -1,12 +1,12 @@
 {
- "version": "2.85.0",
- "url": "SekexBot_Android_v2.85.0.zip",
- "sha256": "a4c6158ecb1a53247a252be87fd1e9e98060c4235143435abcf0b2e9a2b58395",
- "notes": "Pullback Buyer, New card on the Auto tab, Safety",
+ "version": "2.85.2",
+ "url": "SekexBot_Android_v2.85.2.zip",
+ "sha256": "262ba610821e7e0144284ea678c85dce2b9c00874a4a067c3d4f24d4aa94d075",
+ "notes": "Alpaca 'rate limit exceeded' (the red 'Bot error' on Dec 14), Every request to Alpaca is now counted by kind, A second Close tap can no longer open a position the other way, TODAY ",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.85.0",
-  "url": "admin_v2.85.0.enc",
-  "sha256": "9d9aa874ce3da886d030ec12e939a30177c3761990f2ce503c82148132740174"
+  "version": "2.85.2",
+  "url": "admin_v2.85.2.enc",
+  "sha256": "445ff01cc5b39eeed6570862e6bf522cbc070cb4e93bb9e44073dc31cf38bfb9"
  }
 }
