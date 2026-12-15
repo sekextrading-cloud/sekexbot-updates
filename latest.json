@@ -1,12 +1,12 @@
 {
- "version": "2612.02",
- "url": "SekexBot_Android_v2612.02.zip",
- "sha256": "97d1e42783bad22adbae400c99d8b338ab75eab58f8992db3a473394fe4c499c",
- "notes": "Fixed, If your screen still shows that loss after updating, Fixed, Fixed",
+ "version": "2612.03",
+ "url": "SekexBot_Android_v2612.03.zip",
+ "sha256": "56b98c7a569295c6e040d21cb6eccd94debd61b27fcb159ac988487741576d4e",
+ "notes": "Fixed, Now it is ranked by dollars traded in the LAST 15 MINUTES, refreshed every 30 seconds, so it follows where the action is, The pool adds Alpaca's most-trades list (by number ",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.02",
-  "url": "admin_v2612.02.enc",
-  "sha256": "e8b330b5c7d2a73a29006be406e08a6551e647ddb9e0a3641263eb2a604cad1c"
+  "version": "2612.03",
+  "url": "admin_v2612.03.enc",
+  "sha256": "788c18637e7a4ddcc21d8b3850dfb2ae0766f59e8b2c84fc6231689f3838d541"
  }
 }
