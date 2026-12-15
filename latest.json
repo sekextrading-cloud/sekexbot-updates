@@ -1,12 +1,12 @@
 {
- "version": "2612.00",
- "url": "SekexBot_Android_v2612.00.zip",
- "sha256": "a4d822a21f879891e76fb34cdd4e45bb2f0878ff13b0711a639a36730e930956",
- "notes": "New, What it may do, each with its own switch, How it works, Limits the app enforces, not the AI, The stops and targets of agent trades are watched by plain code every few seconds,",
+ "version": "2612.01",
+ "url": "SekexBot_Android_v2612.01.zip",
+ "sha256": "8369304b3646bb113bb4c1a08739c490aa7818126d0a92c630742cf696f073af",
+ "notes": "Know what the Agent is doing from any screen, A status bar under the totals on every tab says it in words, Positions tab, Alerts when the Agent stops itself, not only when it trade",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.00",
-  "url": "admin_v2612.00.enc",
-  "sha256": "607944ff3692e4cb5f7278b0fceadfa50e51fb47f3a3494ee0015eb539a3a0ba"
+  "version": "2612.01",
+  "url": "admin_v2612.01.enc",
+  "sha256": "e811034dc6eeff56eda852289b061e6d63c2153b2ff50474e39646bc23b1b6e8"
  }
 }
