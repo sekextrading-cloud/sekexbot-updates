@@ -1,12 +1,12 @@
 {
- "version": "2.85.2",
- "url": "SekexBot_Android_v2.85.2.zip",
- "sha256": "262ba610821e7e0144284ea678c85dce2b9c00874a4a067c3d4f24d4aa94d075",
- "notes": "Alpaca 'rate limit exceeded' (the red 'Bot error' on Dec 14), Every request to Alpaca is now counted by kind, A second Close tap can no longer open a position the other way, TODAY ",
+ "version": "2612.00",
+ "url": "SekexBot_Android_v2612.00.zip",
+ "sha256": "a4d822a21f879891e76fb34cdd4e45bb2f0878ff13b0711a639a36730e930956",
+ "notes": "New, What it may do, each with its own switch, How it works, Limits the app enforces, not the AI, The stops and targets of agent trades are watched by plain code every few seconds,",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2.85.2",
-  "url": "admin_v2.85.2.enc",
-  "sha256": "445ff01cc5b39eeed6570862e6bf522cbc070cb4e93bb9e44073dc31cf38bfb9"
+  "version": "2612.00",
+  "url": "admin_v2612.00.enc",
+  "sha256": "607944ff3692e4cb5f7278b0fceadfa50e51fb47f3a3494ee0015eb539a3a0ba"
  }
 }
