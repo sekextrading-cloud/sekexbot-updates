@@ -1,12 +1,12 @@
 {
- "version": "2612.01",
- "url": "SekexBot_Android_v2612.01.zip",
- "sha256": "8369304b3646bb113bb4c1a08739c490aa7818126d0a92c630742cf696f073af",
- "notes": "Know what the Agent is doing from any screen, A status bar under the totals on every tab says it in words, Positions tab, Alerts when the Agent stops itself, not only when it trade",
+ "version": "2612.02",
+ "url": "SekexBot_Android_v2612.02.zip",
+ "sha256": "97d1e42783bad22adbae400c99d8b338ab75eab58f8992db3a473394fe4c499c",
+ "notes": "Fixed, If your screen still shows that loss after updating, Fixed, Fixed",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.01",
-  "url": "admin_v2612.01.enc",
-  "sha256": "e811034dc6eeff56eda852289b061e6d63c2153b2ff50474e39646bc23b1b6e8"
+  "version": "2612.02",
+  "url": "admin_v2612.02.enc",
+  "sha256": "e8b330b5c7d2a73a29006be406e08a6551e647ddb9e0a3641263eb2a604cad1c"
  }
 }
