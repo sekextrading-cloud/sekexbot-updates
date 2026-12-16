@@ -1,12 +1,12 @@
 {
- "version": "2612.03",
- "url": "SekexBot_Android_v2612.03.zip",
- "sha256": "56b98c7a569295c6e040d21cb6eccd94debd61b27fcb159ac988487741576d4e",
- "notes": "Fixed, Now it is ranked by dollars traded in the LAST 15 MINUTES, refreshed every 30 seconds, so it follows where the action is, The pool adds Alpaca's most-trades list (by number ",
+ "version": "2612.04",
+ "url": "SekexBot_Android_v2612.04.zip",
+ "sha256": "4ab6265d9d72284495bae0da7d74846ca22bdfb602ee5a86a4f3bcbf777db799",
+ "notes": "AUTO SCALP now waits for the right direction, and switches when the direction changes, One tap ARMS it for the stock on the pad, It uses your scalp take, stop and timed close as be",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.03",
-  "url": "admin_v2612.03.enc",
-  "sha256": "788c18637e7a4ddcc21d8b3850dfb2ae0766f59e8b2c84fc6231689f3838d541"
+  "version": "2612.04",
+  "url": "admin_v2612.04.enc",
+  "sha256": "0de5f1b2c924831a2cbff51cfca333554f4480607ac6e203c4a472abea252c9a"
  }
 }
