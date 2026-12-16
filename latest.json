@@ -1,12 +1,11 @@
 {
- "version": "2612.04",
- "url": "SekexBot_Android_v2612.04.zip",
- "sha256": "4ab6265d9d72284495bae0da7d74846ca22bdfb602ee5a86a4f3bcbf777db799",
- "notes": "AUTO SCALP now waits for the right direction, and switches when the direction changes, One tap ARMS it for the stock on the pad, It uses your scalp take, stop and timed close as be",
- "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
+ "version": "2612.06",
+ "url": "SekexBot_Android_v2612.06.zip",
+ "sha256": "50a69697c488325633604ed9f262bf016eb9e97b6105cbdb97f60eff0ea12086",
+ "notes": "Fixed, important, Now, New, Fixed, Fixed, Fixed",
  "admin": {
-  "version": "2612.04",
-  "url": "admin_v2612.04.enc",
-  "sha256": "0de5f1b2c924831a2cbff51cfca333554f4480607ac6e203c4a472abea252c9a"
+  "version": "2612.06",
+  "url": "admin_v2612.06.enc",
+  "sha256": "84f824ab6865d84b9bd4b0e1d8f8d249d8d0dea095b57562fc8b1bfb81f967c8"
  }
 }
