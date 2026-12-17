@@ -1,11 +1,12 @@
 {
- "version": "2612.06",
- "url": "SekexBot_Android_v2612.06.zip",
- "sha256": "50a69697c488325633604ed9f262bf016eb9e97b6105cbdb97f60eff0ea12086",
- "notes": "Fixed, important, Now, New, Fixed, Fixed, Fixed",
+ "version": "2612.08",
+ "url": "SekexBot_Android_v2612.08.zip",
+ "sha256": "320e08ccb54703a0e17a0d8d0ada392cabdabecc42a3819085a8a3fc52322e9e",
+ "notes": "Fixed, important, The same stale price made the app show a profit that was not there (about +$515 to +$665 on SOXL when the real figure was near +$95) and set the buy limit at $41,",
+ "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.06",
-  "url": "admin_v2612.06.enc",
-  "sha256": "84f824ab6865d84b9bd4b0e1d8f8d249d8d0dea095b57562fc8b1bfb81f967c8"
+  "version": "2612.08",
+  "url": "admin_v2612.08.enc",
+  "sha256": "400a8e298f65103805fedfd866a457d06b8da0e08a98ae264d7ce147202fbb69"
  }
 }
