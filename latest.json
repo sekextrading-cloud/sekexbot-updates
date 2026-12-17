@@ -1,12 +1,12 @@
 {
- "version": "2612.08",
- "url": "SekexBot_Android_v2612.08.zip",
- "sha256": "320e08ccb54703a0e17a0d8d0ada392cabdabecc42a3819085a8a3fc52322e9e",
- "notes": "Fixed, important, The same stale price made the app show a profit that was not there (about +$515 to +$665 on SOXL when the real figure was near +$95) and set the buy limit at $41,",
+ "version": "2612.09",
+ "url": "SekexBot_Android_v2612.09.zip",
+ "sha256": "da03bc2012b5e15690ec05c09fefa0baa6db01075d812a84253d2b8cc3ad30b0",
+ "notes": "AUTO SCALP is faster, AUTO SCALP now cuts and reverses, After a flip exit the reverse entry does not start its wait again, Know the cost, Not tested with real Alpaca",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.08",
-  "url": "admin_v2612.08.enc",
-  "sha256": "400a8e298f65103805fedfd866a457d06b8da0e08a98ae264d7ce147202fbb69"
+  "version": "2612.09",
+  "url": "admin_v2612.09.enc",
+  "sha256": "4518e3afca943881bc61d3171b432ab1ee6d60911914a28e0a62b634d7118375"
  }
 }
