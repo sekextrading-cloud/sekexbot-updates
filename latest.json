@@ -1,12 +1,12 @@
 {
- "version": "2612.09",
- "url": "SekexBot_Android_v2612.09.zip",
- "sha256": "da03bc2012b5e15690ec05c09fefa0baa6db01075d812a84253d2b8cc3ad30b0",
- "notes": "AUTO SCALP is faster, AUTO SCALP now cuts and reverses, After a flip exit the reverse entry does not start its wait again, Know the cost, Not tested with real Alpaca",
+ "version": "2612.10",
+ "url": "SekexBot_Android_v2612.10.zip",
+ "sha256": "bfa0129317d5d8422c1b3a9b25ce16a62df7fa893c891ee9febf52c63a68b363",
+ "notes": "The pad's \"Scalp \u00b7 high volume\" strip now lists a stock only when it is READY, The newest READY is on top, Watchlist stocks get the same READY tag on their chip in the Watchlist st",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.09",
-  "url": "admin_v2612.09.enc",
-  "sha256": "4518e3afca943881bc61d3171b432ab1ee6d60911914a28e0a62b634d7118375"
+  "version": "2612.10",
+  "url": "admin_v2612.10.enc",
+  "sha256": "3721a2ab5e12bac228699a638dee584333ed84001a66bc45fc63d166ff3ceb80"
  }
 }
