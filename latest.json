@@ -1,12 +1,12 @@
 {
- "version": "2612.10",
- "url": "SekexBot_Android_v2612.10.zip",
- "sha256": "bfa0129317d5d8422c1b3a9b25ce16a62df7fa893c891ee9febf52c63a68b363",
- "notes": "The pad's \"Scalp \u00b7 high volume\" strip now lists a stock only when it is READY, The newest READY is on top, Watchlist stocks get the same READY tag on their chip in the Watchlist st",
+ "version": "2612.11",
+ "url": "SekexBot_Android_v2612.11.zip",
+ "sha256": "cd055c6fe1a6191f06b409b9bc422f086b8cc2b2d55a10d2b4f195e72454ca1f",
+ "notes": "AUTO SCALP no longer sits out when it is \"leaning nowhere\", AUTO SCALP has a quick harvest built in, After a quick harvest it looks for the next entry straight away, in either dire",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.10",
-  "url": "admin_v2612.10.enc",
-  "sha256": "3721a2ab5e12bac228699a638dee584333ed84001a66bc45fc63d166ff3ceb80"
+  "version": "2612.11",
+  "url": "admin_v2612.11.enc",
+  "sha256": "2d39b6a8887318633de7ffd7fadc171d6c428ed343845afe69a5832fa2cd3db8"
  }
 }
