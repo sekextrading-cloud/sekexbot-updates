@@ -1,12 +1,12 @@
 {
- "version": "2612.12",
- "url": "SekexBot_Android_v2612.12.zip",
- "sha256": "0b6d90383f2d86c456b05cb7b48efec3b9904869776cdae9e9a453b08a8d16fb",
- "notes": "The Agent now banks profit on its own trades, New section \"Banking profits\" on the Agent tab, \"Go back in after banking\" (on), The Agent's scalps are unchanged (they have their own",
+ "version": "2612.13",
+ "url": "SekexBot_Android_v2612.13.zip",
+ "sha256": "85cef8843075d81f0136b1ee7618b5298a134228194f8b532788087522502ea1",
+ "notes": "Fixed, Not tested with real Alpaca or a real AI",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.12",
-  "url": "admin_v2612.12.enc",
-  "sha256": "5fdfb75fafeb5d6ec8ebbfec2504f09f2cd1b5a612b2431d1aeb7368c53dbb34"
+  "version": "2612.13",
+  "url": "admin_v2612.13.enc",
+  "sha256": "b43a2ca2794069ae3c3328cce7a16a7511932e88dd90bb6251a9f5874625aa54"
  }
 }
