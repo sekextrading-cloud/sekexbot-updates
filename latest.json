@@ -1,12 +1,12 @@
 {
- "version": "2612.11",
- "url": "SekexBot_Android_v2612.11.zip",
- "sha256": "cd055c6fe1a6191f06b409b9bc422f086b8cc2b2d55a10d2b4f195e72454ca1f",
- "notes": "AUTO SCALP no longer sits out when it is \"leaning nowhere\", AUTO SCALP has a quick harvest built in, After a quick harvest it looks for the next entry straight away, in either dire",
+ "version": "2612.12",
+ "url": "SekexBot_Android_v2612.12.zip",
+ "sha256": "0b6d90383f2d86c456b05cb7b48efec3b9904869776cdae9e9a453b08a8d16fb",
+ "notes": "The Agent now banks profit on its own trades, New section \"Banking profits\" on the Agent tab, \"Go back in after banking\" (on), The Agent's scalps are unchanged (they have their own",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.11",
-  "url": "admin_v2612.11.enc",
-  "sha256": "2d39b6a8887318633de7ffd7fadc171d6c428ed343845afe69a5832fa2cd3db8"
+  "version": "2612.12",
+  "url": "admin_v2612.12.enc",
+  "sha256": "5fdfb75fafeb5d6ec8ebbfec2504f09f2cd1b5a612b2431d1aeb7368c53dbb34"
  }
 }
