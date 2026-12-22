@@ -1,12 +1,12 @@
 {
- "version": "2612.13",
- "url": "SekexBot_Android_v2612.13.zip",
- "sha256": "85cef8843075d81f0136b1ee7618b5298a134228194f8b532788087522502ea1",
- "notes": "Fixed, Not tested with real Alpaca or a real AI",
+ "version": "2612.14",
+ "url": "SekexBot_Android_v2612.14.zip",
+ "sha256": "9db549f407434e134638226c42bc33067f6cca4e954af0b19a3740b556a708a9",
+ "notes": "AUTO SCALP, new, After an early flip the same side is rested for 2 minutes, and the other side can go in on a fast price move even though the direction read has not turned yet, Fix",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.13",
-  "url": "admin_v2612.13.enc",
-  "sha256": "b43a2ca2794069ae3c3328cce7a16a7511932e88dd90bb6251a9f5874625aa54"
+  "version": "2612.14",
+  "url": "admin_v2612.14.enc",
+  "sha256": "9954e9905d4487b4a848a94e1d49366acbaec34973061339b01f269a9aeed110"
  }
 }
