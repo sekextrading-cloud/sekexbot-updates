@@ -1,12 +1,12 @@
 {
- "version": "2612.20",
- "url": "SekexBot_Android_v2612.20.zip",
- "sha256": "a9bb6f69abeb38aa3f1012daa7e87171d76a8d22485c579234296225d0ffc347",
- "notes": "Fix, Now every direction read keeps the score fresh in the background (at most every 2 minutes while something is reading it), and a score older than 7 minutes is not used at all, ",
+ "version": "2612.21",
+ "url": "SekexBot_Android_v2612.21.zip",
+ "sha256": "98eab070d0cec624a1af41160c171ac70e24d16266f7867f61c405e29aff6ffc",
+ "notes": "Agent, Fast entries stay inside every Agent limit, No AI look comes before a fast entry, so expect more trades, including more losing ones, Fix (my mistake in v2612",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.20",
-  "url": "admin_v2612.20.enc",
-  "sha256": "f4fc19ec183f8ac453d5d17c39001c2a425a0bb9a136724a29d863a95415b3df"
+  "version": "2612.21",
+  "url": "admin_v2612.21.enc",
+  "sha256": "e1842bff568565c679ed49849c5236163e44b4869ee4c073c67b9f99b93aadb8"
  }
 }
