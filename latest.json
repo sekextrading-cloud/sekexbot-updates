@@ -1,12 +1,12 @@
 {
- "version": "2612.16",
- "url": "SekexBot_Android_v2612.16.zip",
- "sha256": "562bb3f34a04f50b1f5a6217e2ce4d205fb296fc6c07e8217e658ebc62ba27e2",
- "notes": "Fewer pauses on the screen, One price answer is now shared for a second and a half, What you may notice, Not tested with real Alpaca or on the phone, so how much smoother it feels ",
+ "version": "2612.18",
+ "url": "SekexBot_Android_v2612.18.zip",
+ "sha256": "ce47c7f0e791d851067b494b26c1e06ea4730b6e1be27870740e980f70071a9f",
+ "notes": "Cleanup build, Positions now shows who is managing each position, AUTO SCALP will not arm on a stock the Agent is holding, Auto-harvest leaves the Agent's trades and AUTO SCALP's s",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.16",
-  "url": "admin_v2612.16.enc",
-  "sha256": "9780f7af9c87249e01906dd23b1d9986a2a5b881b1e75173308f19042d617a5f"
+  "version": "2612.18",
+  "url": "admin_v2612.18.enc",
+  "sha256": "292181870d2af5a724d7ea0beeb57519883c5fcdda220e10c3c204e5e84c6281"
  }
 }
