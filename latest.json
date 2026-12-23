@@ -1,12 +1,12 @@
 {
- "version": "2612.18",
- "url": "SekexBot_Android_v2612.18.zip",
- "sha256": "ce47c7f0e791d851067b494b26c1e06ea4730b6e1be27870740e980f70071a9f",
- "notes": "Cleanup build, Positions now shows who is managing each position, AUTO SCALP will not arm on a stock the Agent is holding, Auto-harvest leaves the Agent's trades and AUTO SCALP's s",
+ "version": "2612.20",
+ "url": "SekexBot_Android_v2612.20.zip",
+ "sha256": "a9bb6f69abeb38aa3f1012daa7e87171d76a8d22485c579234296225d0ffc347",
+ "notes": "Fix, Now every direction read keeps the score fresh in the background (at most every 2 minutes while something is reading it), and a score older than 7 minutes is not used at all, ",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.18",
-  "url": "admin_v2612.18.enc",
-  "sha256": "292181870d2af5a724d7ea0beeb57519883c5fcdda220e10c3c204e5e84c6281"
+  "version": "2612.20",
+  "url": "admin_v2612.20.enc",
+  "sha256": "f4fc19ec183f8ac453d5d17c39001c2a425a0bb9a136724a29d863a95415b3df"
  }
 }
