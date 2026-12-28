@@ -1,12 +1,12 @@
 {
- "version": "2612.21",
- "url": "SekexBot_Android_v2612.21.zip",
- "sha256": "98eab070d0cec624a1af41160c171ac70e24d16266f7867f61c405e29aff6ffc",
- "notes": "Agent, Fast entries stay inside every Agent limit, No AI look comes before a fast entry, so expect more trades, including more losing ones, Fix (my mistake in v2612",
+ "version": "2612.26",
+ "url": "SekexBot_Android_v2612.26.zip",
+ "sha256": "8022ad6df8cbac4b73ff0fcfd28072990f9b78fee26f48824e2b04f010dba8fd",
+ "notes": "Speed, Nothing else about Fix with Claude changes",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.21",
-  "url": "admin_v2612.21.enc",
-  "sha256": "e1842bff568565c679ed49849c5236163e44b4869ee4c073c67b9f99b93aadb8"
+  "version": "2612.26",
+  "url": "admin_v2612.26.enc",
+  "sha256": "c52b83476c7d2df774ad3a7e62f948be92b8ea61a39db97cb26913d30b33240d"
  }
 }
