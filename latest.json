@@ -1,12 +1,12 @@
 {
- "version": "2612.32",
- "url": "SekexBot_Android_v2612.32.zip",
- "sha256": "c538878f63d79419d747ead9971acf89c752a88fb7b355406e0a59c787799b19",
- "notes": "**AUTO SCALP no longer closes a scalp because of the gap between bid and ask, **Early flip, **Candle flip, Not changed, One thing this cannot fix, Tested with pretend accounts only",
+ "version": "2612.33",
+ "url": "SekexBot_Android_v2612.33.zip",
+ "sha256": "b18656e98960c789655d9ff33e7619ea21f44fd7eaff478b441a141a1e124e65",
+ "notes": "**The SELL button refused a single press, Now an order that was not sent (the app asked a question back, a guardrail warned, Alpaca refused it) does not count as a tap, **A scalp's",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.32",
-  "url": "admin_v2612.32.enc",
-  "sha256": "c565e7a4e500fc8b4facadb083c9f740f954ed56ba4cd35c1d5e24c0193bb281"
+  "version": "2612.33",
+  "url": "admin_v2612.33.enc",
+  "sha256": "8d0ee645ad70981128745fcf31fe8339467fab929737a605034ff83c75412dbf"
  }
 }
