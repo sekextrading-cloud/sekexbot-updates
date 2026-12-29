@@ -1,12 +1,12 @@
 {
- "version": "2612.33",
- "url": "SekexBot_Android_v2612.33.zip",
- "sha256": "b18656e98960c789655d9ff33e7619ea21f44fd7eaff478b441a141a1e124e65",
- "notes": "**The SELL button refused a single press, Now an order that was not sent (the app asked a question back, a guardrail warned, Alpaca refused it) does not count as a tap, **A scalp's",
+ "version": "2612.34",
+ "url": "SekexBot_Android_v2612.34.zip",
+ "sha256": "b128bcef729ceb4fec711be8348fdaa149a7447f2c823537ece0b283ac8a34fd",
+ "notes": "**New, The price will not be the old one, If you have an open position the other way in that stock, it sends nothing and says so, because the order would close that position instea",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.33",
-  "url": "admin_v2612.33.enc",
-  "sha256": "8d0ee645ad70981128745fcf31fe8339467fab929737a605034ff83c75412dbf"
+  "version": "2612.34",
+  "url": "admin_v2612.34.enc",
+  "sha256": "2d64f54d30630ab0ebb04bfeef9532e9cb3d92d158ce4151e9cf9d64f1a153e4"
  }
 }
