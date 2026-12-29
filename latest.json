@@ -1,12 +1,12 @@
 {
- "version": "2612.31",
- "url": "SekexBot_Android_v2612.31.zip",
- "sha256": "8df846db4b39ba0e7a226d2f12f66c42fc3491eb2525ec44eb4e2a565c268341",
- "notes": "**Harvest Watcher can now act on LIVE, With the switch off, or on a day that is not armed, it sends nothing on LIVE and writes down what it would have done, and says which of the t",
+ "version": "2612.32",
+ "url": "SekexBot_Android_v2612.32.zip",
+ "sha256": "c538878f63d79419d747ead9971acf89c752a88fb7b355406e0a59c787799b19",
+ "notes": "**AUTO SCALP no longer closes a scalp because of the gap between bid and ask, **Early flip, **Candle flip, Not changed, One thing this cannot fix, Tested with pretend accounts only",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.31",
-  "url": "admin_v2612.31.enc",
-  "sha256": "16c982c357162f1b5219fa3d828b6378655e19dc072a1d000bb9f33597005726"
+  "version": "2612.32",
+  "url": "admin_v2612.32.enc",
+  "sha256": "b7ef0ffebb23c43148202f96418d72570714e8c59ff72d09dbf1c94c903aa711"
  }
 }
