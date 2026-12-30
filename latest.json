@@ -1,12 +1,12 @@
 {
- "version": "2612.38",
- "url": "SekexBot_Android_v2612.38.zip",
- "sha256": "e878dff25fb5679985e93468c2efb0ac5681e3c88b3eb5a05568df0afe5eb483",
- "notes": "**Options tab, The two columns can now shrink to fit, and the stock buttons wrap onto a second line, Measured in a browser at your screen width",
+ "version": "2612.39",
+ "url": "SekexBot_Android_v2612.39.zip",
+ "sha256": "dd12e5fb9664df7a2ad2f1070d4087ab6d7191cad0ca78b0aaac1711c71d97f6",
+ "notes": "**The jump trader no longer closes positions that another part of the app is managing, Now a JUMP OUT closes only a trade you opened by hand (when that switch is on) or one the jum",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.38",
-  "url": "admin_v2612.38.enc",
-  "sha256": "ed6d22edcdb6f43b3b3c314c66c27ef0ea6e5c921a9ce561632a31560e404b98"
+  "version": "2612.39",
+  "url": "admin_v2612.39.enc",
+  "sha256": "75237497fddad9c12b44c9e311ff95ea1417e4297c5bd78b9d8102025712f278"
  }
 }
