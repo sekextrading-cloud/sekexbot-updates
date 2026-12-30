@@ -1,12 +1,11 @@
 {
- "version": "2612.39",
- "url": "SekexBot_Android_v2612.39.zip",
- "sha256": "dd12e5fb9664df7a2ad2f1070d4087ab6d7191cad0ca78b0aaac1711c71d97f6",
- "notes": "**The jump trader no longer closes positions that another part of the app is managing, Now a JUMP OUT closes only a trade you opened by hand (when that switch is on) or one the jum",
- "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
+ "version": "2612.40",
+ "url": "SekexBot_Android_v2612.40.zip",
+ "sha256": "ebc5416812a12d5c54fa7633934741a38a9d30a3b7eddf8f6238d97fea0601d6",
+ "notes": "**The slow cards no longer make the app wait, Stats, RSI zone, Morning prep, Direction, Reality check, the daily summary and the news / earnings card now answer at once from their ",
  "admin": {
-  "version": "2612.39",
-  "url": "admin_v2612.39.enc",
-  "sha256": "75237497fddad9c12b44c9e311ff95ea1417e4297c5bd78b9d8102025712f278"
+  "version": "2612.40",
+  "url": "admin_v2612.40.enc",
+  "sha256": "cc48e2a929550ea1bf5b111ea458723b492402ecc018285c25e3dc35afb16e98"
  }
 }
