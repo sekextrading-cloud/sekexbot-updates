@@ -1,12 +1,12 @@
 {
- "version": "2612.34",
- "url": "SekexBot_Android_v2612.34.zip",
- "sha256": "b128bcef729ceb4fec711be8348fdaa149a7447f2c823537ece0b283ac8a34fd",
- "notes": "**New, The price will not be the old one, If you have an open position the other way in that stock, it sends nothing and says so, because the order would close that position instea",
+ "version": "2612.38",
+ "url": "SekexBot_Android_v2612.38.zip",
+ "sha256": "e878dff25fb5679985e93468c2efb0ac5681e3c88b3eb5a05568df0afe5eb483",
+ "notes": "**Options tab, The two columns can now shrink to fit, and the stock buttons wrap onto a second line, Measured in a browser at your screen width",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.34",
-  "url": "admin_v2612.34.enc",
-  "sha256": "2d64f54d30630ab0ebb04bfeef9532e9cb3d92d158ce4151e9cf9d64f1a153e4"
+  "version": "2612.38",
+  "url": "admin_v2612.38.enc",
+  "sha256": "ed6d22edcdb6f43b3b3c314c66c27ef0ea6e5c921a9ce561632a31560e404b98"
  }
 }
