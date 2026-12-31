@@ -1,11 +1,12 @@
 {
- "version": "2612.40",
- "url": "SekexBot_Android_v2612.40.zip",
- "sha256": "ebc5416812a12d5c54fa7633934741a38a9d30a3b7eddf8f6238d97fea0601d6",
- "notes": "**The slow cards no longer make the app wait, Stats, RSI zone, Morning prep, Direction, Reality check, the daily summary and the news / earnings card now answer at once from their ",
+ "version": "2612.41",
+ "url": "SekexBot_Android_v2612.41.zip",
+ "sha256": "73cd9d0074b2bf4787a797f42530443149d61502005ac627d6bfab092eef9c86",
+ "notes": "**TODAY P&L showed -$3,000, **\"Reset daily P&L\" did not stick before the bot had been started, The running bot already had this check (v2612, Tested with pretend accounts only, usi",
+ "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.40",
-  "url": "admin_v2612.40.enc",
-  "sha256": "cc48e2a929550ea1bf5b111ea458723b492402ecc018285c25e3dc35afb16e98"
+  "version": "2612.41",
+  "url": "admin_v2612.41.enc",
+  "sha256": "895bcc73c84e656274f36ef9f65b73acfd42d1a8a5413a1ac6328b06bac6af17"
  }
 }
