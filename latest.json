@@ -1,12 +1,12 @@
 {
- "version": "2612.41",
- "url": "SekexBot_Android_v2612.41.zip",
- "sha256": "73cd9d0074b2bf4787a797f42530443149d61502005ac627d6bfab092eef9c86",
- "notes": "**TODAY P&L showed -$3,000, **\"Reset daily P&L\" did not stick before the bot had been started, The running bot already had this check (v2612, Tested with pretend accounts only, usi",
+ "version": "2612.42",
+ "url": "SekexBot_Android_v2612.42.zip",
+ "sha256": "ede350e1dca03a7721a807a8ccc6e25ab82bad4c83356fe1aa02c98e9fc71b5d",
+ "notes": "**Morning Wave and the Radar board were the slowest cards after a restart, They now share one candle download and one table, After 5 minutes the last Morning Wave table and Radar b",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.41",
-  "url": "admin_v2612.41.enc",
-  "sha256": "895bcc73c84e656274f36ef9f65b73acfd42d1a8a5413a1ac6328b06bac6af17"
+  "version": "2612.42",
+  "url": "admin_v2612.42.enc",
+  "sha256": "2b232e1473b610fa616d5b2347b6e54d1de444bf2b70434cd53423a6bb814306"
  }
 }
