@@ -1,12 +1,12 @@
 {
- "version": "2612.43",
- "url": "SekexBot_Android_v2612.43.zip",
- "sha256": "d85597163656259e97cebe8f0d33dd132d84a106704a89dc23a011d533d5aa34",
- "notes": "**Radar tab consolidated, **Right now**, **Next 24 hours** and **Look up a stock** stay open under it, Jump in / Jump out, Day drives, Morning Wave, Prep and Candidates are now clo",
+ "version": "2612.44",
+ "url": "SekexBot_Android_v2612.44.zip",
+ "sha256": "a559ade5232a921494492fcd704f25f3822fc73d24f79c8fb4ba9fd475291d37",
+ "notes": "**Every READY row on the Scalp strip now shows a Predict number, **The strip lists only STRONG and READY rows, Predict is the Edge score, Display only, Cost, Tested with pretend ac",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2612.43",
-  "url": "admin_v2612.43.enc",
-  "sha256": "f0c5409b1deedc19de49fc3c0abafd77f23e5548993b3eb8e3c4e128f133651b"
+  "version": "2612.44",
+  "url": "admin_v2612.44.enc",
+  "sha256": "5d93b624af61b094cd5b9204e930d5e097b3dc2de7c76cfa8596297760d4ee3f"
  }
 }
