@@ -1,12 +1,12 @@
 {
- "version": "2701.04",
- "url": "SekexBot_Android_v2701.04.zip",
- "sha256": "858d0e46fd8dffdbbd2e30cccc0beb9f1c28fc8cd7143498270aa0602c48bba3",
- "notes": "**Agent switch, Code looks every 20 seconds and enters within about 20 seconds of a signal on one of the last two closed 5-minute candles, The trade uses the setup's own stop (1%) ",
+ "version": "2701.05",
+ "url": "SekexBot_Android_v2701.05.zip",
+ "sha256": "047132b7c03b6ac0ca62b2a9f55fa06749a2a02fd05559f90df364cc8086ccbb",
+ "notes": "The Agent's \"Only the tested setup\" switch moved",
  "collector": "https://pubs-thats-joyce-address.trycloudflare.com",
  "admin": {
-  "version": "2701.04",
-  "url": "admin_v2701.04.enc",
-  "sha256": "b44942bbfee62fa60a7c7e5fd544b3599a980e69afe2657329ab45772542517f"
+  "version": "2701.05",
+  "url": "admin_v2701.05.enc",
+  "sha256": "5b32586f91840da8f188ff62da15e624459b933fedeb6ff9aa074f3e4d58c1ab"
  }
 }
